@@ -1,0 +1,34 @@
+{
+	"schemaVersion": 1,
+	"id": "hardcore-time-based-lives",
+	"version": "${version}",
+	"name": "Hardcore time based lives",
+	"description": "A server-side focused hardcore mode mod where death results in a time-based ban instead of a permanent one. Features configurable base death times, escalating global server penalties, personal penalties, hollowed states, and automatic data wiping upon death.",
+	"authors": [
+		"TinoMartino"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "MIT",
+	"icon": "assets/hardcore-time-based-lives/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.tino.hardcore.HardcoreTimeBasedLives"
+		]
+	},
+	"mixins": [
+		"hardcore-time-based-lives.mixins.json"
+	],
+	"custom": {
+		"fabric-api:client-optional": true
+	},
+	"depends": {
+		"fabricloader": ">=0.18.4",
+		"minecraft": "~26.1",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}

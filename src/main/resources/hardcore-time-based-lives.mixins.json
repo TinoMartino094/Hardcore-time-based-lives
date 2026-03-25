@@ -1,0 +1,15 @@
+{
+	"required": true,
+	"package": "com.tino.hardcore.mixin",
+	"compatibilityLevel": "JAVA_25",
+	"mixins": [
+		"ServerPlayerMixin",
+		"PlayerListAccessor"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	},
+	"overwrites": {
+		"requireAnnotations": true
+	}
+}
